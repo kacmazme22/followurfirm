@@ -31,6 +31,9 @@ tickers:
     - symbol: AKBNK
       name: "Akbank"
       enabled: true
+    - symbol: GARAN
+      name: "Garanti"
+      enabled: true
     - symbol: GLYHO
       name: "Global Yatırım Holding"
       enabled: true
